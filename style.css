@@ -1,0 +1,45 @@
+*{
+    max-width: 1200px;
+    margin: auto;
+}
+.mm{
+    width: 1230;
+height: 52;
+top: 20px;
+left: 345px;
+angle: 0 deg;
+opacity: 1;
+display: flex;
+justify-content: space-evenly;
+
+}
+.mm1{
+    width: 130;
+height: 21.999998092651367;
+top: 15px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.mm2{
+    display: flex;
+    width: 447;
+height: 26;
+top: 13px;
+left: 190px;
+angle: 0 deg;
+opacity: 1;
+gap: 40px;
+
+}
+.mm3{
+    display: flex;
+    width: 421;
+height: 48;
+top: 2px;
+left: 809px;
+angle: 0 deg;
+opacity: 1;
+gap: 36px;
+
+}

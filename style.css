@@ -440,7 +440,7 @@ text-align: start;
     font-family: sans-serif;
 font-weight: 700;
 font-size: 20px;
-leading-trim: NONE;
+
 line-height: 150%;
 letter-spacing: 0%;
 text-align: center;
@@ -535,7 +535,7 @@ vertical-align: middle;
     width: 224;
 height: 52;
 gap: 10px;
-angle: 0 deg;
+
 opacity: 1;
 border-radius: 4px;
 padding: 10px 40px;
@@ -543,4 +543,147 @@ border: none;
 color: #FFFFFF;
 background-color: #FF5A30;
 margin-left: -320px;
+}
+
+
+
+
+
+
+    
+
+.ss1 {
+    width: 100%;
+    height: 582px;
+    background-color: #F4F5F6;
+    margin-top: 100PX;
+}
+
+.ss2 {
+    width: 1000px;
+    height: 100%;
+    margin: 0 auto;
+}
+
+.ss3 {
+    font-size: 40px;
+    font-weight: 700;
+    color: #1E212C;
+    text-align: center;
+    padding-top: 72px;
+    margin-bottom: 45px;
+}
+
+.ss4 {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 92px;
+}
+
+.ss5 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss6 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss7 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss8 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss9 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss10 {
+    width: 100px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.ss11 {
+    width: 100%;
+    height: 230px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.ss12 {
+    width: 400px;
+    height: 230px;
+}
+
+.ss13 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #1E212C;
+    margin-top: 0px;
+    margin-bottom: 38px;
+    font-family: sans-serif;
+}
+
+.ss14 {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.ss15 {
+    width: 390px;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 17px;
+    color: #424551;
+    margin-top: 0px;
+    margin-bottom: 14px;
+    font-family: sans-serif;
+}
+
+.ss16 {
+    font-size: 11px;
+    font-weight: 700;
+    color: #1E212C;
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-family: sans-serif;
+}
+
+.ss17 {
+    font-size: 10px;
+    font-weight: 400;
+    color: #787A80;
+    margin-top: 0px;
+    font-family: sans-serif;
+}
+
+.ss18 {
+    width: 309px;
+    height: 230px;
+}
+
+.ss19 {
+    width: 309px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
 }
